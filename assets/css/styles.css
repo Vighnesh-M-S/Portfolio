@@ -813,6 +813,21 @@ body.dark-theme {
 .projects__card:hover {
   background-color: var(--white-color);
 }
+/*===========Certifications===============*/
+
+.certi__title {
+  font-size: var(--h3-font-size);
+  margin-bottom: 1.25rem;
+  justify-content: center;
+}
+
+.certi__container {
+  grid-template-columns: 250px;
+  justify-content: center;
+  row-gap: 1rem;
+  padding-top: 1rem;
+}
+
 
 /*=============== CONTACT ===============*/
 .contact {
