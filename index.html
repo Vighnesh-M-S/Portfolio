@@ -89,7 +89,7 @@
          <section class="home section" id="home">
             <div class="home__container container grid">
                <h1 class="home__name">
-                  VIGHNESH S
+                  VIGHNESH M S
                </h1>
 
                <div class="home__perfil">
@@ -114,6 +114,10 @@
 
                      <a href="https://github.com/Vighnesh-M-S/" target="_blank" class="home__social-link">
                         <i class="ri-github-line"></i>
+                     </a>
+
+                     <a href="https://huggingface.co/" target="_blank" class="home__social-link">
+                        <i class="ri-robot-line"></i>
                      </a>
                   </div>
                </div>
@@ -263,114 +267,82 @@
                <span>Projects.</span>
             </h2>
 
-            <div class="projects__container container grid">
-               <article class="projects__card">
-                  <div class="projects__image">
-                     <img src="assets/img/img1.jpg" alt="image" class="projects__img">
-
-                     <a href="#" class="projects__button button">
-                        <i class="ri-arrow-right-up-line"></i>
-                     </a>
+            <!-- Project Categories (Folders) -->
+            <div class="project-categories container grid" id="project-categories">
+               <article class="project-folder" data-category="software">
+                  <div class="folder-icon">
+                     <i class="ri-folder-line"></i>
                   </div>
-
-                  <div class="projects__content">
-                     <h3 class="projects__subtitle">Software</h3>
-                     <h2 class="projects__title">Junk-File Oraganiser </h2>
-
-                     <p class="projects__description">
-                        With the help of python and with the help of knowledge on file 
-                        extension, created a program that would group similar files 
-                        together. This would organize the files on your computer and 
-                        make them easy to find.
-                     </p>
-                  </div>
-
-                  <div class="projects__buttons">
-                     <a href="https://github.com/" target="_blank" class="projects__link">
-                        <i class="ri-github-line"></i> View
-                     </a>
-
-                     <!-- <a href="https://dribbble.com/" target="_blank" class="projects__link">
-                        <i class="ri-dribbble-line"></i> View
-                     </a> -->
-                  </div>
+                  <h3 class="folder-title">Software Development</h3>
+                  <p class="folder-description">Web apps, mobile apps, and software solutions</p>
                </article>
+
+               <article class="project-folder" data-category="machine-learning">
+                  <div class="folder-icon">
+                     <i class="ri-brain-line"></i>
+                  </div>
+                  <h3 class="folder-title">Machine Learning</h3>
+                  <p class="folder-description">AI models, neural networks, and ML applications</p>
+               </article>
+
+               <article class="project-folder" data-category="data-science">
+                  <div class="folder-icon">
+                     <i class="ri-bar-chart-line"></i>
+                  </div>
+                  <h3 class="folder-title">Data Science</h3>
+                  <p class="folder-description">Data analysis, visualization, and analytics</p>
+               </article>
+
+               <article class="project-folder" data-category="product-management">
+                  <div class="folder-icon">
+                     <i class="ri-tools-line"></i>
+                  </div>
+                  <h3 class="folder-title">Product Management</h3>
+                  <p class="folder-description">Product strategy and management tools</p>
+               </article>
+            </div>
+
+            <!-- Software Development Projects -->
+            <div class="projects__container container grid" id="software-projects" style="display: none;">
+               <div class="projects-header">
+                  <button class="back-button" onclick="showCategories()">
+                     <i class="ri-arrow-left-line"></i> Back to Categories
+                  </button>
+                  <h3 class="category-title">Software Development Projects</h3>
+               </div>
 
                <article class="projects__card">
                   <div class="projects__image">
                      <img src="assets/img/img2.jpg" alt="image" class="projects__img">
-
                      <a href="#" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
-
                   <div class="projects__content">
                      <h3 class="projects__subtitle">Website</h3>
                      <h2 class="projects__title">Food Ordering</h2>
-
                      <p class="projects__description">
                         With the help of MERN stack along with react js and 
                         mongo DB created a replica of the food ordering website.
                      </p>
                   </div>
-
                   <div class="projects__buttons">
                      <a href="https://github.com/Vighnesh-M-S/web-app/" target="_blank" class="projects__link">
                         <i class="ri-github-line"></i> View
                      </a>
-
-                     <!-- <a href="https://dribbble.com/" target="_blank" class="projects__link">
-                        <i class="ri-dribbble-line"></i> View
-                     </a> -->
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <div class="projects__image">
-                     <img src="assets/img/img3.jpg" alt="image" class="projects__img">
-
-                     <a href="#" class="projects__button button">
-                        <i class="ri-arrow-right-up-line"></i>
-                     </a>
-                  </div>
-
-                  <div class="projects__content">
-                     <h3 class="projects__subtitle">Analytics</h3>
-                     <h2 class="projects__title">Network Analysis for Twitch Social Network </h2>
-
-                     <p class="projects__description">
-                        To uncover how communities are interlocked based on attributes such 
-                        as Community membership and stream style/type. For community detection, 
-                        we have used two different approaches- Louvain method and K-Means 
-                        Clustering method.
-                     </p>
-                  </div>
-
-                  <div class="projects__buttons">
-                     <a href="https://github.com/" target="_blank" class="projects__link">
-                        <i class="ri-github-line"></i> View
-                     </a>
-
-                     <!-- <a href="https://dribbble.com/" target="_blank" class="projects__link">
-                        <i class="ri-dribbble-line"></i> View
-                     </a> -->
                   </div>
                </article>
 
                <article class="projects__card">
                   <div class="projects__image">
                      <img src="assets/img/img4.jpg" alt="image" class="projects__img">
-
                      <a href="#" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
-
                   <div class="projects__content">
                      <h3 class="projects__subtitle">App</h3>
                      <h2 class="projects__title">Workout Application</h2>
-
                      <p class="projects__description">
                         With the help of android studio and java prepared an app 
                         for Workout. This would help you maintain time and do your 
@@ -378,124 +350,23 @@
                         a healthy diet.
                      </p>
                   </div>
-
                   <div class="projects__buttons">
                      <a href="https://github.com/" target="_blank" class="projects__link">
                         <i class="ri-github-line"></i> View
                      </a>
-
-                     <!-- <a href="https://dribbble.com/" target="_blank" class="projects__link">
-                        <i class="ri-dribbble-line"></i> View
-                     </a> -->
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <div class="projects__image">
-                     <img src="assets/img/img5.jpg" alt="image" class="projects__img">
-
-                     <a href="#" class="projects__button button">
-                        <i class="ri-arrow-right-up-line"></i>
-                     </a>
-                  </div>
-
-                  <div class="projects__content">
-                     <h3 class="projects__subtitle">Analytics</h3>
-                     <h2 class="projects__title">Cyber Crime Data Analytics </h2>
-
-                     <p class="projects__description">
-                        Using data analytics tool and Tableau create a data visualisation 
-                        for cyber crime date for the year 2019 and 2020.
-
-                     </p>
-                  </div>
-
-                  <div class="projects__buttons">
-                     <a href="https://github.com/Vighnesh-M-S/data-analytics/" target="_blank" class="projects__link">
-                        <i class="ri-github-line"></i> View
-                     </a>
-
-                     <!-- <a href="https://dribbble.com/" target="_blank" class="projects__link">
-                        <i class="ri-dribbble-line"></i> View
-                     </a> -->
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <div class="projects__image">
-                     <img src="assets/img/img6.jpg" alt="image" class="projects__img">
-
-                     <a href="#" class="projects__button button">
-                        <i class="ri-arrow-right-up-line"></i>
-                     </a>
-                  </div>
-
-                  <div class="projects__content">
-                     <h3 class="projects__subtitle">Machine Learning</h3>
-                     <h2 class="projects__title">News_Categorisation System</h2>
-
-                     <p class="projects__description">
-                        Using information retrieval technique classifying 
-                        the news into different categories.
-                     </p>
-                  </div>
-
-                  <div class="projects__buttons">
-                     <a href="https://github.com/" target="_blank" class="projects__link">
-                        <i class="ri-github-line"></i> View
-                     </a>
-
-                     <!-- <a href="https://dribbble.com/" target="_blank" class="projects__link">
-                        <i class="ri-dribbble-line"></i> View
-                     </a> -->
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <div class="projects__image">
-                     <img src="assets/img/img7.jpg" alt="image" class="projects__img">
-
-                     <a href="#" class="projects__button button">
-                        <i class="ri-arrow-right-up-line"></i>
-                     </a>
-                  </div>
-
-                  <div class="projects__content">
-                     <h3 class="projects__subtitle">Machine Learning(Website)</h3>
-                     <h2 class="projects__title">Automation of Attendance Monitoring using Deep Learning </h2>
-
-                     <p class="projects__description">
-                        Using machine learning models such as media pipe and arc face created an attendance 
-                        monitoring system that will mark student's attendance using facial recognition.
-                        Published the research paper on the above topic in the IJERT journal 2023 
-                        march edition.
-                     </p>
-                  </div>
-
-                  <div class="projects__buttons">
-                     <a href="https://github.com/" target="_blank" class="projects__link">
-                        <i class="ri-github-line"></i> View
-                     </a>
-
-                     <!-- <a href="https://dribbble.com/" target="_blank" class="projects__link">
-                        <i class="ri-dribbble-line"></i> View
-                     </a> -->
                   </div>
                </article>
 
                <article class="projects__card">
                   <div class="projects__image">
                      <img src="assets/img/img8.jpg" alt="image" class="projects__img">
-
                      <a href="#" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
-
                   <div class="projects__content">
                      <h3 class="projects__subtitle">Django Application</h3>
-                     <h2 class="projects__title">To-Do list App </h2>
-
+                     <h2 class="projects__title">To-Do list App</h2>
                      <p class="projects__description">
                         With the help of Django Application along with 
                         HTML, CSS , JavaScript built a To-Do list Application
@@ -503,31 +374,23 @@
                         do and then manipulate with the list.
                      </p>
                   </div>
-
                   <div class="projects__buttons">
                      <a href="https://github.com/Vighnesh-M-S/To-Do_List/" target="_blank" class="projects__link">
                         <i class="ri-github-line"></i> View
                      </a>
-
-                     <!-- <a href="https://dribbble.com/" target="_blank" class="projects__link">
-                        <i class="ri-dribbble-line"></i> View
-                     </a> -->
                   </div>
                </article>
 
                <article class="projects__card">
                   <div class="projects__image">
                      <img src="assets/img/img9.jpg" alt="image" class="projects__img">
-
                      <a href="#" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
-
                   <div class="projects__content">
                      <h3 class="projects__subtitle">OpenSource Project</h3>
-                     <h2 class="projects__title">Url Shortner </h2>
-
+                     <h2 class="projects__title">Url Shortner</h2>
                      <p class="projects__description">
                         With the help of LAMP stack 
                         (Linux, Apache, Mysql, Php) built a URL shortener
@@ -535,79 +398,201 @@
                         shortened URL to redirect to original content.
                      </p>
                   </div>
-
                   <div class="projects__buttons">
                      <a href="https://github.com/Vighnesh-M-S/Url-Shortner/" target="_blank" class="projects__link">
                         <i class="ri-github-line"></i> View
                      </a>
-
-                     <!-- <a href="https://dribbble.com/" target="_blank" class="projects__link">
-                        <i class="ri-dribbble-line"></i> View
-                     </a> -->
                   </div>
                </article>
-               
-                  <article class="projects__card">
-                     <div class="projects__image">
-                        <img src="assets/img/img10.jpg" alt="image" class="projects__img">
-   
-                        <a href="#" class="projects__button button">
-                           <i class="ri-arrow-right-up-line"></i>
-                        </a>
-                     </div>
-   
-                     <div class="projects__content">
-                        <h3 class="projects__subtitle">Software</h3>
-                        <h2 class="projects__title">Library Manager</h2>
-   
-                        <p class="projects__description">
-                           Used java springboot framework to build a working library
-                           management application for the librarians to maintain the readers.
-                        </p>
-                     </div>
-   
-                     <div class="projects__buttons">
-                        <a href="https://github.com/" target="_blank" class="projects__link">
-                           <i class="ri-github-line"></i> View
-                        </a>
-   
-                        <!-- <a href="https://dribbble.com/" target="_blank" class="projects__link">
-                           <i class="ri-dribbble-line"></i> View
-                        </a> -->
-                     </div>
-                  </article>
 
-                  
-                     <article class="projects__card">
-                        <div class="projects__image">
-                           <img src="assets/img/img11.jpg" alt="image" class="projects__img">
-      
-                           <a href="#" class="projects__button button">
-                              <i class="ri-arrow-right-up-line"></i>
-                           </a>
-                        </div>
-      
-                        <div class="projects__content">
-                           <h3 class="projects__subtitle">Software</h3>
-                           <h2 class="projects__title">Stock Simulator</h2>
-      
-                           <p class="projects__description">
-                              Built a react app for replicating stock visualisation.
-                           </p>
-                        </div>
-      
-                        <div class="projects__buttons">
-                           <a href="https://github.com/" target="_blank" class="projects__link">
-                              <i class="ri-github-line"></i> View
-                           </a>
-      
-                           <!-- <a href="https://dribbble.com/" target="_blank" class="projects__link">
-                              <i class="ri-dribbble-line"></i> View
-                           </a> -->
-                        </div>
-                     </article>
-      
-   
+               <article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/img10.jpg" alt="image" class="projects__img">
+                     <a href="#" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Software</h3>
+                     <h2 class="projects__title">Library Manager</h2>
+                     <p class="projects__description">
+                        Used java springboot framework to build a working library
+                        management application for the librarians to maintain the readers.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> View
+                     </a>
+                  </div>
+               </article>
+
+               <article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/img11.jpg" alt="image" class="projects__img">
+                     <a href="#" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Software</h3>
+                     <h2 class="projects__title">Stock Simulator</h2>
+                     <p class="projects__description">
+                        Built a react app for replicating stock visualisation.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> View
+                     </a>
+                  </div>
+               </article>
+            </div>
+
+            <!-- Machine Learning Projects -->
+            <div class="projects__container container grid" id="machine-learning-projects" style="display: none;">
+               <div class="projects-header">
+                  <button class="back-button" onclick="showCategories()">
+                     <i class="ri-arrow-left-line"></i> Back to Categories
+                  </button>
+                  <h3 class="category-title">Machine Learning Projects</h3>
+               </div>
+
+               <article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/img6.jpg" alt="image" class="projects__img">
+                     <a href="#" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Machine Learning</h3>
+                     <h2 class="projects__title">News_Categorisation System</h2>
+                     <p class="projects__description">
+                        Using information retrieval technique classifying 
+                        the news into different categories.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> View
+                     </a>
+                  </div>
+               </article>
+
+               <article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/img7.jpg" alt="image" class="projects__img">
+                     <a href="#" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Machine Learning(Website)</h3>
+                     <h2 class="projects__title">Automation of Attendance Monitoring using Deep Learning</h2>
+                     <p class="projects__description">
+                        Using machine learning models such as media pipe and arc face created an attendance 
+                        monitoring system that will mark student's attendance using facial recognition.
+                        Published the research paper on the above topic in the IJERT journal 2023 
+                        march edition.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> View
+                     </a>
+                  </div>
+               </article>
+            </div>
+
+            <!-- Data Science Projects -->
+            <div class="projects__container container grid" id="data-science-projects" style="display: none;">
+               <div class="projects-header">
+                  <button class="back-button" onclick="showCategories()">
+                     <i class="ri-arrow-left-line"></i> Back to Categories
+                  </button>
+                  <h3 class="category-title">Data Science Projects</h3>
+               </div>
+
+               <article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/img3.jpg" alt="image" class="projects__img">
+                     <a href="#" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Analytics</h3>
+                     <h2 class="projects__title">Network Analysis for Twitch Social Network</h2>
+                     <p class="projects__description">
+                        To uncover how communities are interlocked based on attributes such 
+                        as Community membership and stream style/type. For community detection, 
+                        we have used two different approaches- Louvain method and K-Means 
+                        Clustering method.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> View
+                     </a>
+                  </div>
+               </article>
+
+               <article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/img5.jpg" alt="image" class="projects__img">
+                     <a href="#" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Analytics</h3>
+                     <h2 class="projects__title">Cyber Crime Data Analytics</h2>
+                     <p class="projects__description">
+                        Using data analytics tool and Tableau create a data visualisation 
+                        for cyber crime date for the year 2019 and 2020.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/Vighnesh-M-S/data-analytics/" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> View
+                     </a>
+                  </div>
+               </article>
+            </div>
+
+            <!-- Product Management Projects -->
+            <div class="projects__container container grid" id="product-management-projects" style="display: none;">
+               <div class="projects-header">
+                  <button class="back-button" onclick="showCategories()">
+                     <i class="ri-arrow-left-line"></i> Back to Categories
+                  </button>
+                  <h3 class="category-title">Product Management Projects</h3>
+               </div>
+
+               <article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/img1.jpg" alt="image" class="projects__img">
+                     <a href="#" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Software</h3>
+                     <h2 class="projects__title">Junk-File Organiser</h2>
+                     <p class="projects__description">
+                        With the help of python and with the help of knowledge on file 
+                        extension, created a program that would group similar files 
+                        together. This would organize the files on your computer and 
+                        make them easy to find.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> View
+                     </a>
+                  </div>
+               </article>
             </div>
          </section>
          <!-- ==================== Certificates ================= -->
@@ -754,12 +739,12 @@
 
                   <div class="contact__social-data">
                      <div>
-                        <p class="contact__social-description-1">
+                        <!-- <p class="contact__social-description-1">
                            Does not send emails
                         </p>
-   
+    -->
                         <p class="contact__social-description-2">
-                           Write me on my social networks
+                           Connect with me on my social networks
                         </p>
                      </div>
 
@@ -775,6 +760,10 @@
                         <a href="https://www.linkedin.com/in/vighnesh-m-s/" class="contact__social-link" target="_blank">
                            <i class="ri-linkedin-box-line"></i>
                         </a>
+
+                        <a href="https://huggingface.co/" class="contact__social-link" target="_blank">
+                           <i class="ri-robot-line"></i>
+                        </a>
                      </div>
                   </div>
                </div>
@@ -784,35 +773,49 @@
 
       <!--==================== FOOTER ====================-->
       <footer class="footer">
-         <div class="footer__container container grid">
+         <div class="footer__container container">
             <ul class="footer__links">
                <li>
                   <a href="#home" class="footer__link">Home</a>
                </li>
-
                <li>
                   <a href="#about" class="footer__link">About</a>
                </li>
-
+               <li>
+                  <a href="#services" class="footer__link">Services</a>
+               </li>
                <li>
                   <a href="#projects" class="footer__link">Projects</a>
                </li>
+               <li>
+                  <a href="#contact" class="footer__link">Contact</a>
+               </li>
             </ul>
 
-            
+            <!-- <span class="footer__copy">
+               &#169; Bedimcode. All rigths reserved
+            </span> -->
          </div>
       </footer>
 
-      <!--========== SCROLL UP ==========-->
+      <!--==================== SCROLL UP ====================-->
       <a href="#" class="scrollup" id="scroll-up">
-         <i class="ri-arrow-up-s-line"></i>
+         <i class="ri-arrow-up-line"></i>
       </a>
+
+      <!--==================== IMAGE MODAL ====================-->
+      <div class="image-modal" id="image-modal">
+         <div class="image-modal__content">
+            <span class="image-modal__close" id="modal-close">&times;</span>
+            <img src="" alt="Enlarged image" class="image-modal__img" id="modal-img">
+         </div>
+      </div>
 
       <!--=============== SCROLLREVEAL ===============-->
       <script src="assets/js/scrollreveal.min.js"></script>
       
       <!--=============== EMAIL JS ===============-->
-      <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+      <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
 
       <!--=============== MAIN JS ===============-->
       <script src="assets/js/main.js"></script>

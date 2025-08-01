@@ -6,6 +6,9 @@
    &__name{
       font-size: var(--biggest-font-size);
       text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
    }
    &__perfil{
       position: relative;

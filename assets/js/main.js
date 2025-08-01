@@ -141,3 +141,108 @@ const sr = ScrollReveal({
             .about__container .section__title-1, .about__info, 
             .contact__social, .contact__data`, {origin: 'left'})
  sr.reveal(`.services__card, .projects__card`, {interval: 100})
+
+/*=============== PROJECT FOLDER NAVIGATION ===============*/
+const projectFolders = document.querySelectorAll('.project-folder')
+const projectCategories = document.getElementById('project-categories')
+const softwareProjects = document.getElementById('software-projects')
+const machineLearningProjects = document.getElementById('machine-learning-projects')
+const dataScienceProjects = document.getElementById('data-science-projects')
+const productManagementProjects = document.getElementById('product-management-projects')
+
+// Add click event to each folder
+projectFolders.forEach(folder => {
+    folder.addEventListener('click', () => {
+        const category = folder.getAttribute('data-category')
+        showProjects(category)
+    })
+})
+
+// Function to show specific project category
+function showProjects(category) {
+    // Hide all project sections
+    hideAllProjects()
+    
+    // Hide categories
+    projectCategories.style.display = 'none'
+    
+    // Show specific category
+    switch(category) {
+        case 'software':
+            softwareProjects.style.display = 'grid'
+            break
+        case 'machine-learning':
+            machineLearningProjects.style.display = 'grid'
+            break
+        case 'data-science':
+            dataScienceProjects.style.display = 'grid'
+            break
+        case 'product-management':
+            productManagementProjects.style.display = 'grid'
+            break
+    }
+    
+    // Scroll to projects section
+    document.getElementById('projects').scrollIntoView({ behavior: 'smooth' })
+}
+
+// Function to show categories again
+function showCategories() {
+    // Hide all project sections
+    hideAllProjects()
+    
+    // Show categories
+    projectCategories.style.display = 'grid'
+}
+
+// Function to hide all project sections
+function hideAllProjects() {
+    softwareProjects.style.display = 'none'
+    machineLearningProjects.style.display = 'none'
+    dataScienceProjects.style.display = 'none'
+    productManagementProjects.style.display = 'none'
+}
+
+/*=============== IMAGE MODAL ===============*/
+const imageModal = document.getElementById('image-modal'),
+      modalImg = document.getElementById('modal-img'),
+      modalClose = document.getElementById('modal-close')
+
+// Get all certificate images (images inside services__card with projects__img class)
+const certificateImages = document.querySelectorAll('.services__card .projects__img')
+
+// Add click event to each certificate image
+certificateImages.forEach(img => {
+    img.addEventListener('click', () => {
+        imageModal.classList.add('show')
+        modalImg.src = img.src
+        modalImg.alt = img.alt
+        document.body.style.overflow = 'hidden' // Prevent scrolling when modal is open
+    })
+})
+
+// Close modal when clicking the close button
+if(modalClose){
+    modalClose.addEventListener('click', () => {
+        imageModal.classList.remove('show')
+        document.body.style.overflow = '' // Restore scrolling
+    })
+}
+
+// Close modal when clicking outside the image
+if(imageModal){
+    imageModal.addEventListener('click', (e) => {
+        if(e.target === imageModal){
+            imageModal.classList.remove('show')
+            document.body.style.overflow = '' // Restore scrolling
+        }
+    })
+}
+
+// Close modal with Escape key
+document.addEventListener('keydown', (e) => {
+    if(e.key === 'Escape' && imageModal.classList.contains('show')){
+        imageModal.classList.remove('show')
+        document.body.style.overflow = '' // Restore scrolling
+    }
+})
