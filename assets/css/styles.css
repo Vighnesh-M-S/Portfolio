@@ -414,6 +414,53 @@ body.dark-theme {
 .home__social-link:hover {
   background-color: var(--black-color);
 }
+.home__social-link {
+  background-color: var(--black-color-light);
+  color: var(--white-color);
+  font-size: 1.25rem;
+  padding: 6px;
+  display: grid;
+  place-items: center;
+  transition: background-color 0.3s;
+  position: relative;
+  /* Custom tooltip styling */
+}
+.home__social-link:hover {
+  background-color: var(--black-color);
+}
+.home__social-link .huggingface-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: currentColor;
+}
+.home__social-link[title]:hover::after {
+  content: attr(title);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--black-color);
+  color: var(--white-color);
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: var(--font-medium);
+  white-space: nowrap;
+  z-index: 1000;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.home__social-link[title]:hover::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: var(--black-color);
+  margin-bottom: -0.25rem;
+  z-index: 1000;
+}
 .home__info {
   margin-top: 4rem;
 }
@@ -740,6 +787,20 @@ body.dark-theme {
   color: var(--black-color);
   margin-bottom: 1rem;
   transition: all 0.4s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.folder-icon i {
+  transition: all 0.4s ease;
+}
+.folder-icon .icon-separator {
+  font-size: 1.5rem;
+  color: var(--first-color);
+  font-weight: bold;
+  margin: 0 0.25rem;
+  transition: all 0.4s ease;
 }
 
 .folder-title {
@@ -771,7 +832,7 @@ body.dark-theme {
   gap: 0.5rem;
   background-color: var(--first-color);
   color: var(--white-color);
-  padding: 0.75rem 1.5rem;
+  padding: 0.5rem 1rem;
   border: none;
   border-radius: 0.5rem;
   font-size: var(--small-font-size);
@@ -784,7 +845,7 @@ body.dark-theme {
   transform: translateX(-3px);
 }
 .back-button i {
-  font-size: 1.1rem;
+  font-size: 1rem;
 }
 
 .category-title {
@@ -824,7 +885,7 @@ body.dark-theme {
 }
 @media screen and (min-width: 1150px) {
   .project-categories {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 /*=============== IMAGE MODAL ===============*/
@@ -1064,9 +1125,44 @@ body.dark-theme {
   display: grid;
   place-items: center;
   transition: background-color 0.3s;
+  position: relative;
+  /* Custom tooltip styling */
 }
 .contact__social-link:hover {
   background-color: var(--first-color);
+}
+.contact__social-link .huggingface-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: currentColor;
+}
+.contact__social-link[title]:hover::after {
+  content: attr(title);
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--black-color);
+  color: var(--white-color);
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: var(--font-medium);
+  white-space: nowrap;
+  z-index: 1000;
+  margin-bottom: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.contact__social-link[title]:hover::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 5px solid transparent;
+  border-top-color: var(--black-color);
+  margin-bottom: -0.25rem;
+  z-index: 1000;
 }
 .contact__message {
   color: var(--white-color);

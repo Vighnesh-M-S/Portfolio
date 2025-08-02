@@ -147,7 +147,6 @@ const projectFolders = document.querySelectorAll('.project-folder')
 const projectCategories = document.getElementById('project-categories')
 const softwareProjects = document.getElementById('software-projects')
 const machineLearningProjects = document.getElementById('machine-learning-projects')
-const dataScienceProjects = document.getElementById('data-science-projects')
 const productManagementProjects = document.getElementById('product-management-projects')
 
 // Add click event to each folder
@@ -174,9 +173,6 @@ function showProjects(category) {
         case 'machine-learning':
             machineLearningProjects.style.display = 'grid'
             break
-        case 'data-science':
-            dataScienceProjects.style.display = 'grid'
-            break
         case 'product-management':
             productManagementProjects.style.display = 'grid'
             break
@@ -199,7 +195,6 @@ function showCategories() {
 function hideAllProjects() {
     softwareProjects.style.display = 'none'
     machineLearningProjects.style.display = 'none'
-    dataScienceProjects.style.display = 'none'
     productManagementProjects.style.display = 'none'
 }
 
