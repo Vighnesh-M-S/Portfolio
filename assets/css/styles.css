@@ -1323,14 +1323,18 @@ body.dark-theme {
   }
   .nav {
     height: calc(var(--header-height) + 2rem);
-    column-gap: 4rem;
+    column-gap: 2rem;
+  }
+  .nav__logo-name, .nav__link {
+    white-space: nowrap;
   }
   .nav__close, .nav__toggle, .nav__title, .nav__name {
     display: none;
   }
   .nav__list {
     flex-direction: row;
-    column-gap: 4rem;
+    align-items: center;
+    column-gap: 2.25rem;
   }
   .nav__menu {
     margin-left: auto;
@@ -1351,7 +1355,7 @@ body.dark-theme {
   .nav__link-button {
     background-color: var(--black-color);
     color: var(--white-color);
-    padding: 1.1rem 1.5rem;
+    padding: 1.1rem 1.25rem;
   }
   .nav__link-button:hover {
     color: var(--white-color);

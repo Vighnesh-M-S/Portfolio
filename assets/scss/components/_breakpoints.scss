@@ -105,7 +105,12 @@
 
    .nav{
       height: calc(var(--header-height) + 2rem);
-      column-gap: 4rem;
+      column-gap: 2rem;
+
+      &__logo-name,
+      &__link{
+         white-space: nowrap;
+      }
 
       &__close,
       &__toggle,
@@ -115,7 +120,8 @@
       }
       &__list{
          flex-direction: row;
-         column-gap: 4rem;
+         align-items: center;
+         column-gap: 2.25rem;
       }
       &__menu{
          margin-left: auto;
@@ -138,7 +144,7 @@
    .nav__link-button{
       background-color: var(--black-color);
       color: var(--white-color);
-      padding: 1.1rem 1.5rem;
+      padding: 1.1rem 1.25rem;
 
       &:hover{
          color: var(--white-color);

@@ -13,6 +13,8 @@
       <!--=============== CSS ===============-->
       <link rel="stylesheet" href="assets/css/styles.css">
 
+      <meta name="description" content="Vighnesh M S, AI engineer and product builder in Bengaluru. LLM agents, RAG, voice AI and evals.">
+
       <title>Vighnesh M S — AI Engineer & Product Builder</title>
    </head>
    <body>
@@ -37,6 +39,10 @@
 
                   <li class="nav__item">
                      <a href="#about" class="nav__link">About Me</a>
+                  </li>
+
+                  <li class="nav__item">
+                     <a href="#experience" class="nav__link">Experience</a>
                   </li>
 
                   <li class="nav__item">
@@ -94,7 +100,7 @@
 
                <div class="home__perfil">
                   <div class="home__image">
-                     <img src="assets/img/home-perfil.jpg" alt="image" class="home__img">
+                     <img src="assets/img/home-perfil.jpg" alt="Vighnesh M S" class="home__img">
                      <div class="home__shadow"></div>
 
                      <img src="assets/img/curved-arrow.svg" alt="" class="home__arrow">
@@ -124,7 +130,7 @@
 
                <div class="home__info">
                   <p class="home__description">
-                     AI Engineer & Product Builder — shipping production agentic systems, voice AI, and RAG pipelines. M.Tech CS, IIIT Trichy 2025. Open to AI Engineer, APM, and FDE roles.
+                     AI Engineer &amp; Product Builder. I build LLM agents, voice AI and RAG systems, then measure where they break. M.Tech CS, IIIT Tiruchirappalli (2025). Open to AI Engineer, Product Manager and Forward Deployed Engineer roles. Available immediately.
                   </p>
                   
                   <a href="#about" class="home__scroll">
@@ -147,7 +153,7 @@
 
                <div class="about__perfil">
                   <div class="about__image">
-                     <img src="assets/img/about-perfil.jpg" alt="image" class="about__img">
+                     <img src="assets/img/about-perfil.jpg" alt="Vighnesh M S at work" class="about__img">
 
                      <div class="about__shadow"></div>
 
@@ -159,14 +165,14 @@
 
                <div class="about__info">
                   <p class="about__description">
-                     I am a <b>Postgraduate in Computer Science</b> with expertise in 
-                     <b>Software Development</b>, <b>Machine Learning</b>, and <b>Data Science</b>. 
-                     I specialize in creating innovative solutions that bridge technology and business needs.
+                     I build <b>LLM agents</b>, <b>RAG systems</b> and <b>voice AI</b>, and I score them on real failures. 
+                     At TripFactory I shipped a support agent that resolves <b>70%+</b> of queries without a human. 
+                     My rule is that the model proposes and code decides, with a person in the loop for risky cases.
                   </p>
 
                   <ul class="about__list">
                      <li class="about__item">
-                        <b>My Skills Are:</b> Python, FastAPI, LangGraph, LangChain, RAG (FAISS, ChromaDB), LLM APIs (Claude, Gemini, OpenAI), MCP Protocol, PostgreSQL, Docker, GCP Cloud Run, Core Java, SQL, Git, Tableau, Figma
+                        <b>My Skills Are:</b> Python, FastAPI, LangGraph, LangChain, RAG (FAISS, ChromaDB), evals, LLM APIs (Claude, Gemini, Groq), MCP, Presidio, PostgreSQL, SQLite, Docker, GCP Cloud Run, SQL, Git, Tableau, Figma
                      </li>
                   </ul>
 
@@ -199,12 +205,11 @@
                         <i class="ri-code-box-line"></i>
                      </div>
    
-                     <h2 class="services__title">Software Development</h2>
+                     <h2 class="services__title">AI Agents &amp; RAG</h2>
    
                      <p class="services__description">
-                        Building scalable, efficient, and user-friendly software solutions. 
-                        From front-end development to back-end architecture, I ensure seamless integration 
-                        and optimal performance.
+                        LangGraph agents with human approval for risky cases, RAG pipelines on FAISS and ChromaDB, 
+                        and MCP servers that let an LLM call real tools.
                      </p>
                   </div>
                </article>
@@ -218,13 +223,12 @@
                         <i class="ri-terminal-window-fill"></i>
                      </div>
    
-                     <h2 class="services__title">Machine Learning & Data Science</h2>
+                     <h2 class="services__title">Evals &amp; Data</h2>
    
                      <p class="services__description">
                         
-                        Developing advanced machine learning models and data science solutions. 
-                        From predictive analytics to deep learning applications, I ensure data-driven insights 
-                        that drive business growth.
+                        Eval sets and failure analysis on real data. In Docu Analyser, 60% of failures were retrieval, 
+                        so chunking fixes beat a bigger model. Computer vision at 89.9% F1 on 15,000+ slides.
                      </p>
                   </div>
                </article>
@@ -242,9 +246,65 @@
                      <h2 class="services__title">Product Management</h2>
    
                      <p class="services__description">
-                        Strategic product development and end-to-end product management. 
-                        From market research and user experience design to product strategy and 
-                        stakeholder management, I ensure successful product delivery and business growth.
+                        Turning user pain points and funnel data into shipped features: a 73% drop-off found in SQL, 
+                        a fix that lifted 30-day retention by 35%, and A/B tests with a clear metric.
+                     </p>
+                  </div>
+               </article>
+            </div>
+         </section>
+
+         <!--==================== EXPERIENCE ====================-->
+         <section class="services section" id="experience">
+            <h2 class="section__title-2">
+               <span>Experience.</span>
+            </h2>
+
+            <div class="services__container container grid">
+               <article class="services__card">
+                  <div class="services__border"></div>
+                  <div class="services__content">
+                     <div class="services__icon">
+                        <div class="services__box"></div>
+                        <i class="ri-suitcase-line"></i>
+                     </div>
+                     <h2 class="services__title">TripFactory</h2>
+                     <p class="services__description">
+                        <b>SDE-I, Oct 2025 to May 2026</b><br>
+                        Shipped a RAG support agent (ChromaDB, LangChain, Gemini, LangGraph) that resolves 70%+ of queries without a human. 
+                        Cut p95 latency from 4s to 800ms. Cut bug-resolution time from 3 to 4 weeks to 1 week with an automated tracer. 
+                        Found a 73% funnel drop-off in SQL, and the fix lifted 30-day retention by 35%.
+                     </p>
+                  </div>
+               </article>
+
+               <article class="services__card">
+                  <div class="services__border"></div>
+                  <div class="services__content">
+                     <div class="services__icon">
+                        <div class="services__box"></div>
+                        <i class="ri-microscope-line"></i>
+                     </div>
+                     <h2 class="services__title">NIMHANS (Red.Cell)</h2>
+                     <p class="services__description">
+                        <b>Research Fellow, Jul 2024 to Jul 2025</b><br>
+                        Trained a Faster R-CNN detector on 15,000+ blood-smear slides and reached 89.9% F1. 
+                        Kept the data HIPAA-safe and presented the results to clinicians.
+                     </p>
+                  </div>
+               </article>
+
+               <article class="services__card">
+                  <div class="services__border"></div>
+                  <div class="services__content">
+                     <div class="services__icon">
+                        <div class="services__box"></div>
+                        <i class="ri-robot-line"></i>
+                     </div>
+                     <h2 class="services__title">Outlier</h2>
+                     <p class="services__description">
+                        <b>LLM training, Jan 2025 to present</b><br>
+                        Rectifying LLM responses and working on domain-specific projects across image, coding and language.
                      </p>
                   </div>
                </article>
@@ -295,70 +355,25 @@
                   <h3 class="category-title">Software Portfolio</h3>
                </div>
 
-               <!-- <article class="projects__card">
-                  <div class="projects__image">
-                     <img src="assets/img/img2.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
-                        <i class="ri-arrow-right-up-line"></i>
-                     </a>
-                  </div>
-                  <div class="projects__content">
-                     <h3 class="projects__subtitle">Website</h3>
-                     <h2 class="projects__title">Food Ordering</h2>
-                     <p class="projects__description">
-                        With the help of MERN stack along with react js and 
-                        mongo DB created a replica of the food ordering website.
-                     </p>
-                  </div>
-                  <div class="projects__buttons">
-                     <a href="https://github.com/Vighnesh-M-S/web-app/" target="_blank" class="projects__link">
-                        <i class="ri-github-line"></i> View
-                     </a>
-                  </div>
-               </article> -->
-
                <article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/sbt.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
+                     <img src="assets/img/gcc.png" alt="GCC Atlas" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/GCC_Web" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
                   <div class="projects__content">
-                     <h3 class="projects__subtitle">Backend-Application</h3>
-                     <h2 class="projects__title">Stablecoin Depeg Tracker</h2>
+                     <h3 class="projects__subtitle">Decision Tool</h3>
+                     <h2 class="projects__title">GCC Atlas</h2>
                      <p class="projects__description">
-                        A modular system for predicting stablecoin depeg risks using real-time data from DeFi protocols, blockchain APIs, and
-social sentiment. Designed feature-specific risk analyzers and a dashboard for continuous monitoring and scoring.
+                        Live tool that ranks six Indian cities for a company opening a Global Capability Centre. The ranking is plain JavaScript so every score stays explainable, and Groq only turns a typed description into slider weights and answers questions. Built with Claude Code.
                      </p>
                   </div>
                   <div class="projects__buttons">
-                     <a href="https://github.com/Vighnesh-M-S/SBT" target="_blank" class="projects__link">
+                     <a href="https://github.com/Vighnesh-M-S/GCC_Web" target="_blank" class="projects__link">
                         <i class="ri-github-line"></i> Repo
                      </a>
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <div class="projects__image">
-                     <img src="assets/img/pmhelp.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
-                        <i class="ri-arrow-right-up-line"></i>
-                     </a>
-                  </div>
-                  <div class="projects__content">
-                     <h3 class="projects__subtitle">Web Application</h3>
-                     <h2 class="projects__title">PM Helper</h2>
-                     <p class="projects__description">
-                        Built a Portfolio Builder app with user authentication, backend storage, and public portfolio sharing. Enabled features
-like likes, views tracking, and personalized dashboards for project visibility and engagement.
-                     </p>
-                  </div>
-                  <div class="projects__buttons">
-                     <a href="https://github.com/Vighnesh-M-S/PM_Helper" target="_blank" class="projects__link">
-                        <i class="ri-github-line"></i> Repo
-                     </a>
-                     <a href="https://portfoliomaker.streamlit.app/" target="_blank" class="projects__link">
+                     <a href="https://gccweb-eight.vercel.app" target="_blank" class="projects__link">
                         <i class="ri-ie-line"></i> Live
                      </a>
                   </div>
@@ -366,8 +381,29 @@ like likes, views tracking, and personalized dashboards for project visibility a
 
                <article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/triggerz.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
+                     <img src="assets/img/mcp.png" alt="WooCommerce Agent Connector" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/woocommerce-agent-connector" target="_blank" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">MCP Server</h3>
+                     <h2 class="projects__title">WooCommerce Agent Connector</h2>
+                     <p class="projects__description">
+                        Read-only MCP server built for Razorpay Agent Studio: 9 typed tools that an LLM can call, OAuth or API-key auth, a 25 req/s token-bucket rate limiter, retries on HTTP 429, and 31 automated tests.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/Vighnesh-M-S/woocommerce-agent-connector" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> Repo
+                     </a>
+                  </div>
+               </article>
+
+<article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/triggerz.jpg" alt="Triggerz" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/event_triggerz" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
@@ -391,92 +427,48 @@ storage, supporting scheduled and API-based triggers with real-time execution, l
                   
                </article>
 
-               <article class="projects__card">
+<article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/img2.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
+                     <img src="assets/img/pmhelp.jpg" alt="PM Helper" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/PM_Helper" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
                   <div class="projects__content">
-                     <h3 class="projects__subtitle">Website</h3>
-                     <h2 class="projects__title">Food Ordering</h2>
+                     <h3 class="projects__subtitle">Web Application</h3>
+                     <h2 class="projects__title">PM Helper</h2>
                      <p class="projects__description">
-                        With the help of MERN stack along with react js and 
-                        mongo DB created a replica of the food ordering website.
+                        Built a Portfolio Builder app with user authentication, backend storage, and public portfolio sharing. Enabled features
+like likes, views tracking, and personalized dashboards for project visibility and engagement.
                      </p>
                   </div>
                   <div class="projects__buttons">
-                     <a href="https://github.com/Vighnesh-M-S/web-app/" target="_blank" class="projects__link">
+                     <a href="https://github.com/Vighnesh-M-S/PM_Helper" target="_blank" class="projects__link">
                         <i class="ri-github-line"></i> Repo
+                     </a>
+                     <a href="https://portfoliomaker.streamlit.app/" target="_blank" class="projects__link">
+                        <i class="ri-ie-line"></i> Live
                      </a>
                   </div>
                </article>
 
-               <article class="projects__card">
+<article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/img8.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
+                     <img src="assets/img/sbt.jpg" alt="Stablecoin Depeg Tracker" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/SBT" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
                   <div class="projects__content">
-                     <h3 class="projects__subtitle">Django Application</h3>
-                     <h2 class="projects__title">To-Do list App</h2>
+                     <h3 class="projects__subtitle">Backend-Application</h3>
+                     <h2 class="projects__title">Stablecoin Depeg Tracker</h2>
                      <p class="projects__description">
-                        With the help of Django Application along with 
-                        HTML, CSS , JavaScript built a To-Do list Application
-                        where you can login create the list of items you want to 
-                        do and then manipulate with the list.
+                        A modular system for predicting stablecoin depeg risks using real-time data from DeFi protocols, blockchain APIs, and
+social sentiment. Designed feature-specific risk analyzers and a dashboard for continuous monitoring and scoring.
                      </p>
                   </div>
                   <div class="projects__buttons">
-                     <a href="https://github.com/Vighnesh-M-S/To-Do_List/" target="_blank" class="projects__link">
-                        <i class="ri-github-line"></i> Repo
-                     </a>
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <div class="projects__image">
-                     <img src="assets/img/img9.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
-                        <i class="ri-arrow-right-up-line"></i>
-                     </a>
-                  </div>
-                  <div class="projects__content">
-                     <h3 class="projects__subtitle">OpenSource Project</h3>
-                     <h2 class="projects__title">Url Shortner</h2>
-                     <p class="projects__description">
-                        With the help of LAMP stack 
-                        (Linux, Apache, Mysql, Php) built a URL shortener
-                        for shortening the url and then using the 
-                        shortened URL to redirect to original content.
-                     </p>
-                  </div>
-                  <div class="projects__buttons">
-                     <a href="https://github.com/Vighnesh-M-S/Url-Shortner/" target="_blank" class="projects__link">
-                        <i class="ri-github-line"></i> Repo
-                     </a>
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <div class="projects__image">
-                     <img src="assets/img/img11.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
-                        <i class="ri-arrow-right-up-line"></i>
-                     </a>
-                  </div>
-                  <div class="projects__content">
-                     <h3 class="projects__subtitle">Software</h3>
-                     <h2 class="projects__title">Stock Simulator</h2>
-                     <p class="projects__description">
-                        Built a react app for replicating stock visualisation.
-                     </p>
-                  </div>
-                  <div class="projects__buttons">
-                     <a href="https://github.com/Vighnesh-M-S/Stocks" target="_blank" class="projects__link">
+                     <a href="https://github.com/Vighnesh-M-S/SBT" target="_blank" class="projects__link">
                         <i class="ri-github-line"></i> Repo
                      </a>
                   </div>
@@ -494,7 +486,7 @@ storage, supporting scheduled and API-based triggers with real-time execution, l
                <article class="projects__card">
                   <div class="projects__image">
                      <img src="assets/img/gst.png" alt="GhostDesk" class="projects__img">
-                     <a href="https://github.com/Vighnesh-M-S/Ghostdesk" class="projects__button button">
+                     <a href="https://github.com/Vighnesh-M-S/Ghostdesk" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
@@ -502,20 +494,23 @@ storage, supporting scheduled and API-based triggers with real-time execution, l
                      <h3 class="projects__subtitle">Agentic AI Pipeline</h3>
                      <h2 class="projects__title">GhostDesk</h2>
                      <p class="projects__description">
-                        8-agent LangGraph pipeline for enterprise document automation — PII redaction (Presidio) before any LLM inference, intent classification, OCR, risk scoring, confidence-threshold HITL gate, and full audit trail. Built solo in under a week. Found production failure from real enterprise data.
+                        8-agent LangGraph pipeline for enterprise document automation — PII redaction (Presidio) before any LLM inference, intent classification, OCR, risk scoring, confidence-threshold HITL gate, and full audit trail. Real emails exposed a malformed MIME failure that dropped attachments, and I traced the root cause and fixed it.
                      </p>
                   </div>
                   <div class="projects__buttons">
                      <a href="https://github.com/Vighnesh-M-S/Ghostdesk" target="_blank" class="projects__link">
                         <i class="ri-github-line"></i> Repo
                      </a>
+                     <a href="https://ghost-desk.streamlit.app/" target="_blank" class="projects__link">
+                        <i class="ri-ie-line"></i> Live
+                     </a>
                   </div>
                </article>
 
-               <article class="projects__card">
+<article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/insurio.png" alt="Insurio" class="projects__img">
-                     <a href="https://huggingface.co/spaces/VGreatVig07/Insurio" class="projects__button button">
+                     <img src="assets/img/insurio_card.png" alt="Insurio" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/Insurio" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
@@ -523,7 +518,7 @@ storage, supporting scheduled and API-based triggers with real-time execution, l
                      <h3 class="projects__subtitle">Voice AI Agent</h3>
                      <h2 class="projects__title">Insurio</h2>
                      <p class="projects__description">
-                        Full AI voice agent for insurance customers — Sarvam STT, Gemini LLM, Sarvam TTS, RAG with citation-grounding guardrails, Hindi/English/Hinglish multilingual routing. Built and deployed in 48 hours using Claude Code. Found Hinglish routing failure from production call logs and fixed it.
+                        Full AI voice agent for insurance customers — Sarvam STT, Gemini LLM, Sarvam TTS, RAG with citation-grounding guardrails, Hindi/English/Hinglish multilingual routing. Built with Claude Code. Found Hinglish routing failure from production call logs and fixed it.
                      </p>
                   </div>
                   <div class="projects__buttons">
@@ -536,69 +531,18 @@ storage, supporting scheduled and API-based triggers with real-time execution, l
                   </div>
                </article>
 
-               <article class="projects__card">
+<article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/rbc.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
+                     <img src="assets/img/docu.jpg" alt="Docu Analyser" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/Docu_Analyzer" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
                   <div class="projects__content">
-                     <h3 class="projects__subtitle">Machine Learning</h3>
-                     <h2 class="projects__title">Red_Cell.AI</h2>
-                     <p class="projects__description">
-                        AI-powered pipeline for red blood cell morphological analysis using TensorFlow and Deep Learning, achieving 89.9%
-F1-score in classifying RBC types and detecting anomalies linked to blood doping across 15,000+ cell samples.
-Built a proof of concept, integrating deep learning, statistical modeling, and altitude correction to enable a personalized,
-ABP-based athlete doping detection model using predictive and prescriptive modeling techniques.
-                     </p>
-                  </div>
-                  <div class="projects__buttons">
-                     <a href="https://github.com/Vighnesh-M-S/Red_cell.Ai" target="_blank" class="projects__link">
-                        <i class="ri-github-line"></i> Repo
-                     </a>
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <div class="projects__image">
-                     <img src="assets/img/bot.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
-                        <i class="ri-arrow-right-up-line"></i>
-                     </a>
-                  </div>
-                  <div class="projects__content">
-                     <h3 class="projects__subtitle">Machine Learning</h3>
-                     <h2 class="projects__title">Market-Maker-Bot</h2>
-                     <p class="projects__description">
-                        Built a dynamic market-making bot using Hummingbot by enhancing the Simple PMM template with volatility-aware
-spreads, trend detection, and inventory risk management for better execution in varying market conditions.
-– Deployed and tested the strategy on the ETH-USDT pair using Binance Paper Trade for live performance evaluation.
-                     </p>
-                  </div>
-                  <div class="projects__buttons">
-                     <a href="https://github.com/Vighnesh-M-S/Market-Maker-Bot" target="_blank" class="projects__link">
-                        <i class="ri-github-line"></i> Repo
-                     </a>
-                  </div>
-               </article>
-
-               <article class="projects__card">
-                  <div class="projects__image">
-                     <img src="assets/img/docu.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
-                        <i class="ri-arrow-right-up-line"></i>
-                     </a>
-                  </div>
-                  <div class="projects__content">
-                     <h3 class="projects__subtitle">RAG_Application</h3>
+                     <h3 class="projects__subtitle">RAG Evaluation</h3>
                      <h2 class="projects__title">Docu Analyser</h2>
                      <p class="projects__description">
-Built a custom RAG pipeline with FAISS for efficient document retrieval and a Streamlit interface for user interaction.
-Fine-tuned the Phi-3 Mini model using QLoRA with PEFT and BitsAndBytes on custom legal QA data.
-Deployed locally via Ollama with FAISS-based RAG and Streamlit interface for low-latency contract analysis chatbot.
-
-
+                        RAG pipeline on FAISS with a 3-metric evaluation harness (retrieval relevance, answer faithfulness, hallucination rate). It scored about 75% overall and showed 60% of failures were retrieval, so chunking experiments, not a bigger model, improved results by 18%. Compared Phi-3 against other Ollama and Hugging Face models, plus a small QLoRA fine-tune.
                      </p>
                   </div>
                   <div class="projects__buttons">
@@ -613,8 +557,161 @@ Deployed locally via Ollama with FAISS-based RAG and Streamlit interface for low
 
                <article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/email.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
+                     <img src="assets/img/paylane.png" alt="Paylane Support Agent" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/paylane-support-agent" target="_blank" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Support Agent with Evals</h3>
+                     <h2 class="projects__title">Paylane Support Agent</h2>
+                     <p class="projects__description">
+                        Customer-support agent built as a take-home. The model never sees raw customer data: it gets four guarded tools, and every refund rule (verified customer, $75 limit, 30-day window, no repeat refunds) is enforced in code. Wrote 12 scripted eval conversations with deterministic checks, and found and fixed four real failures, including invented refund timelines and tickets not linked to an account.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/Vighnesh-M-S/paylane-support-agent" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> Repo
+                     </a>
+                  </div>
+               </article>
+
+<article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/ivr.jpg" alt="Doctor IVR" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/Doctor_IVR" target="_blank" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Voice AI</h3>
+                     <h2 class="projects__title">Doctor IVR</h2>
+                     <p class="projects__description">
+                        Phone booking agent that lets women in remote and urban areas reach doctors: Twilio call in, Whisper speech recognition, Gemini reasoning, a spoken reply and PostgreSQL session memory on Cloud Run. Three failures appeared only under concurrent load: STT misrecognition, an LLM timeout and a PostgreSQL race condition.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/Vighnesh-M-S/Doctor_IVR" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> Repo
+                     </a>
+                  </div>
+               </article>
+
+<article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/checker.png" alt="Grounded Answer Checker" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/grounded-answer-checker" target="_blank" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">LLM Evaluation</h3>
+                     <h2 class="projects__title">Grounded Answer Checker</h2>
+                     <p class="projects__description">
+                        Deterministic checker that tells which claims in an AI answer a reference document supports. It splits an answer into claims, treats numbers and negation as hard facts, and flags contradicted claims instead of calling them supported.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/Vighnesh-M-S/grounded-answer-checker" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> Repo
+                     </a>
+                  </div>
+               </article>
+
+               <article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/reranker.png" alt="Hybrid RAG Reranker" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/-Reranker_Sprint" target="_blank" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">RAG Application</h3>
+                     <h2 class="projects__title">Hybrid RAG Reranker</h2>
+                     <p class="projects__description">
+                        Question-answering API over 20 industrial-safety PDFs. It combines FAISS semantic search (MiniLM) with BM25 keyword scores, returns short cited extractive answers, and abstains when confidence is low. With the reranker, answer success rose from 75% to 87.5% and average context relevance from 0.72 to 0.85 on my eval.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/Vighnesh-M-S/-Reranker_Sprint" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> Repo
+                     </a>
+                  </div>
+               </article>
+
+               <article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/taskforge.png" alt="TaskForge" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/TaskForge" target="_blank" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Autonomous Agent</h3>
+                     <h2 class="projects__title">TaskForge</h2>
+                     <p class="projects__description">
+                        Give it a task involving a file and a web lookup and it plans the steps, runs them with real tools, verifies the result and reports evidence. A LangGraph loop (understand, plan, execute, observe, adapt, verify) with four tools. Verification re-reads the output files from disk and runs an LLM-written check script instead of trusting its own log.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/Vighnesh-M-S/TaskForge" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> Repo
+                     </a>
+                     <a href="https://taskforge-bx63.onrender.com" target="_blank" class="projects__link">
+                        <i class="ri-ie-line"></i> Live
+                     </a>
+                  </div>
+               </article>
+
+<article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/rbc.jpg" alt="Red_Cell.AI" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/Red_cell.Ai" target="_blank" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Computer Vision</h3>
+                     <h2 class="projects__title">Red_Cell.AI</h2>
+                     <p class="projects__description">
+                        Faster R-CNN (ResNet-50) with transfer learning and class-weighted loss for imbalanced data, trained on 15,000+ blood-smear slides to detect anomalies linked to blood doping. Reached 89.9% F1 after YOLO missed the accuracy target. Done with NIMHANS clinicians on HIPAA-safe data.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/Vighnesh-M-S/Red_cell.Ai" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> Repo
+                     </a>
+                  </div>
+               </article>
+
+               <article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/vahan.png" alt="Vahan Vehicle Registrations" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/Automobile_Insights" target="_blank" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Data Dashboard</h3>
+                     <h2 class="projects__title">Vahan Registrations Dashboard</h2>
+                     <p class="projects__description">
+                        Streamlit dashboard of monthly vehicle registrations from the Vahan portal, built for an investor. The data came as separate financial-year downloads, so I cleaned and merged FY2021 to FY2025, then charted registrations by vehicle type and by manufacturer. The README documents the data limits and a roadmap.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/Vighnesh-M-S/Automobile_Insights" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> Repo
+                     </a>
+                     <a href="https://huggingface.co/spaces/VGreatVig07/Automobile_Insights" target="_blank" class="projects__link">
+                        <i class="ri-ie-line"></i> Live
+                     </a>
+                  </div>
+               </article>
+
+<article class="projects__card">
+                  <div class="projects__image">
+                     <img src="assets/img/email.jpg" alt="Email Classifier" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/Email_classifier" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
@@ -637,52 +734,29 @@ robust preprocessing pipeline using NLTK for text cleaning, lemmatization, and T
                   </div>
                </article>
 
-               <article class="projects__card">
+<article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/ivr.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
+                     <img src="assets/img/bot.jpg" alt="Market-Maker-Bot" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/Market-Maker-Bot" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
                   <div class="projects__content">
-                     <h3 class="projects__subtitle">IVR</h3>
-                     <h2 class="projects__title">Doctor IVR</h2>
+                     <h3 class="projects__subtitle">Machine Learning</h3>
+                     <h2 class="projects__title">Market-Maker-Bot</h2>
                      <p class="projects__description">
-                        Devised a audio-enabled IVR system to assist women in both remote and urban areas with AI-driven doctor
-consultations and appointment booking. Integrated Twilio for voice input along with Whisper Gemini and Google Cloud.
-
+                        Built a dynamic market-making bot using Hummingbot by enhancing the Simple PMM template with volatility-aware
+spreads, trend detection, and inventory risk management for better execution in varying market conditions.
+– Deployed and tested the strategy on the ETH-USDT pair using Binance Paper Trade for live performance evaluation.
                      </p>
                   </div>
                   <div class="projects__buttons">
-                     <a href="https://github.com/Vighnesh-M-S/gdg_campus-challenge" target="_blank" class="projects__link">
+                     <a href="https://github.com/Vighnesh-M-S/Market-Maker-Bot" target="_blank" class="projects__link">
                         <i class="ri-github-line"></i> Repo
                      </a>
                   </div>
                </article>
-
-               <article class="projects__card">
-               <div class="projects__image">
-                  <img src="assets/img/img5.jpg" alt="image" class="projects__img">
-                  <a href="#" class="projects__button button">
-                     <i class="ri-arrow-right-up-line"></i>
-                  </a>
-               </div>
-               <div class="projects__content">
-                  <h3 class="projects__subtitle">Analytics</h3>
-                  <h2 class="projects__title">Cyber Crime Data Analytics</h2>
-                  <p class="projects__description">
-                     Using data analytics tool and Tableau create a data visualisation 
-                     for cyber crime date for the year 2019 and 2020.
-                  </p>
-               </div>
-               <div class="projects__buttons">
-                  <a href="https://github.com/Vighnesh-M-S/data-analytics/" target="_blank" class="projects__link">
-                     <i class="ri-github-line"></i> Repo
-                  </a>
-               </div>
-            </article>
             </div>
-
 
             <!-- Product Management Projects -->
             <div class="projects__container container grid" id="product-management-projects" style="display: none;">
@@ -696,7 +770,7 @@ consultations and appointment booking. Integrated Twilio for voice input along w
                <article class="projects__card">
                   <div class="projects__image">
                      <img src="assets/img/inti.jpeg" alt="Integration Intelligence" class="projects__img">
-                     <a href="https://vighnesh-m-s.github.io/integration-intelligence/report/index.html" class="projects__button button">
+                     <a href="https://vighnesh-m-s.github.io/integration-intelligence/report/index.html" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
@@ -719,8 +793,29 @@ consultations and appointment booking. Integrated Twilio for voice input along w
 
                <article class="projects__card">
                   <div class="projects__image">
+                     <img src="assets/img/happysmile.png" alt="HappySmile Voice Assistant" class="projects__img">
+                     <a href="https://github.com/Vighnesh-M-S/happysmile-prototype" target="_blank" class="projects__button button">
+                        <i class="ri-arrow-right-up-line"></i>
+                     </a>
+                  </div>
+                  <div class="projects__content">
+                     <h3 class="projects__subtitle">Product Case Study Prototype</h3>
+                     <h2 class="projects__title">HappySmile AI Voice Assistant</h2>
+                     <p class="projects__description">
+                        Clickable prototype for a product case study on a fictional chain of dental clinics in India. A patient screen shows the confirmation after an enquiry, and a front-desk inbox lists leads for 3 pilot clinics. A single static page built with React and Tailwind, with mock data and no backend.
+                     </p>
+                  </div>
+                  <div class="projects__buttons">
+                     <a href="https://github.com/Vighnesh-M-S/happysmile-prototype" target="_blank" class="projects__link">
+                        <i class="ri-github-line"></i> Repo
+                     </a>
+                  </div>
+               </article>
+
+               <article class="projects__card">
+                  <div class="projects__image">
                      <img src="assets/img/dreamstreet.png" alt="DreamStreet" class="projects__img">
-                     <a href="https://onedrive.live.com/:p:/g/personal/135843D16F8FCDB8/IQAedFEXjvNnSo2lZ9Q_1Ih1AR1jnKkOItYKXD1A7kWw30g?e=bXdb51" class="projects__button button">
+                     <a href="https://onedrive.live.com/:p:/g/personal/135843D16F8FCDB8/IQAedFEXjvNnSo2lZ9Q_1Ih1AR1jnKkOItYKXD1A7kWw30g?e=bXdb51" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
@@ -740,8 +835,8 @@ consultations and appointment booking. Integrated Twilio for voice input along w
 
                <article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/tmcafe.jpeg" alt="TM Cafe" class="projects__img">
-                     <a href="https://1drv.ms/p/c/135843d16f8fcdb8/IQCwoN4a7xJRToPN2I_dcUz3Aal23vBxHUaHrjbo2dfNhcg?e=nG6uvv" class="projects__button button">
+                     <img src="assets/img/tmcafe.jpeg" alt="TrulyMadly TM Café" class="projects__img">
+                     <a href="https://1drv.ms/p/c/135843d16f8fcdb8/IQCwoN4a7xJRToPN2I_dcUz3Aal23vBxHUaHrjbo2dfNhcg?e=nG6uvv" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
@@ -761,8 +856,8 @@ consultations and appointment booking. Integrated Twilio for voice input along w
 
                <article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/subs.svg" alt="Subspace" class="projects__img">
-                     <a href="#" class="projects__button button">
+                     <img src="assets/img/subs.svg" alt="Subspace Payment" class="projects__img">
+                     <a href="https://app.notion.com/p/Subspace_PM_Assignment-3b41987d528c80c3b543fdde468748bd?source=copy_link" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
@@ -782,8 +877,8 @@ consultations and appointment booking. Integrated Twilio for voice input along w
 
                <article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/scaler.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
+                     <img src="assets/img/scaler.jpg" alt="Scalar" class="projects__img">
+                     <a href="https://www.notion.so/Cold-Lead-Reactivation-24b1987d528c8041958dd0866bcb3839" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
@@ -804,8 +899,8 @@ consultations and appointment booking. Integrated Twilio for voice input along w
 
                <article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/pavo.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
+                     <img src="assets/img/pavo.jpg" alt="PAVO AI" class="projects__img">
+                     <a href="https://www.notion.so/Primary-Research-Pavo-AI-2001987d528c80e8ba83e2dc729074eb" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
@@ -826,8 +921,8 @@ consultations and appointment booking. Integrated Twilio for voice input along w
 
                <article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/raga.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
+                     <img src="assets/img/raga.jpg" alt="RAGA AI" class="projects__img">
+                     <a href="https://www.notion.so/Product-Requirements-Document-22e1987d528c800eb9d1f0d945c6a266" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
@@ -848,8 +943,8 @@ consultations and appointment booking. Integrated Twilio for voice input along w
 
                <article class="projects__card">
                   <div class="projects__image">
-                     <img src="assets/img/leap.jpg" alt="image" class="projects__img">
-                     <a href="#" class="projects__button button">
+                     <img src="assets/img/leap.jpg" alt="Leap Finance" class="projects__img">
+                     <a href="https://www.notion.so/Brand-Perception-Monitor-2421987d528c80f18991ec2036ffec13" target="_blank" class="projects__button button">
                         <i class="ri-arrow-right-up-line"></i>
                      </a>
                   </div>
@@ -901,7 +996,7 @@ consultations and appointment booking. Integrated Twilio for voice input along w
                   <div class="services__content">
                      <div class="services__icon"></div>
 
-                     <img src="assets/img/ml.jpg" alt="image" class="projects__img">
+                     <img src="assets/img/ml.jpg" alt="Machine Learning certificate" class="projects__img">
                      <h2 class="certi__title">Machine Learning</h2>
    
                      
@@ -917,7 +1012,7 @@ consultations and appointment booking. Integrated Twilio for voice input along w
                         
                      </div>
    
-                     <img src="assets/img/pro.jpg" alt="image" class="projects__img">
+                     <img src="assets/img/pro.jpg" alt="Product Management certificate" class="projects__img">
                      <h2 class="certi__title">Product Management</h2>
    
                     
@@ -934,7 +1029,7 @@ consultations and appointment booking. Integrated Twilio for voice input along w
                         
                      </div>
    
-                     <img src="assets/img/finan.jpg" alt="image" class="projects__img">
+                     <img src="assets/img/finan.jpg" alt="Financial Modeling certificate" class="projects__img">
                      <h2 class="certi__title">Financial Modeling</h2>
    
                     
@@ -950,7 +1045,7 @@ consultations and appointment booking. Integrated Twilio for voice input along w
                         
                      </div>
    
-                     <img src="assets/img/bus.jpg" alt="image" class="projects__img">
+                     <img src="assets/img/bus.jpg" alt="Business Analytics certificate" class="projects__img">
                      <h2 class="certi__title">Business Analytics</h2>
    
                     
@@ -987,8 +1082,8 @@ consultations and appointment booking. Integrated Twilio for voice input along w
                   <form action="" class="contact__form" id="contact-form">
                      <div class="contact__group">
                         <div class="contact__box">
-                           <input type="text" name="user_name" class="contact__input" id="name" required placeholder="First Name">
-                           <label for="name" class="contact__label">First Name</label>
+                           <input type="text" name="user_name" class="contact__input" id="name" required placeholder="Full Name">
+                           <label for="name" class="contact__label">Full Name</label>
                         </div>
    
                         <div class="contact__box">
@@ -1030,7 +1125,7 @@ consultations and appointment booking. Integrated Twilio for voice input along w
                      </div>
 
                      <div class="contact__social-links">
-                        <a href="https://www.facebook.com/profile.php?id=100004786308228/" class="contact__social-link" target="_blank" title="Facebook">
+                        <a href="https://www.facebook.com/profile.php?id=100004786308228" class="contact__social-link" target="_blank" title="Facebook">
                            <i class="ri-facebook-circle-line"></i>
                         </a>
    
@@ -1038,6 +1133,14 @@ consultations and appointment booking. Integrated Twilio for voice input along w
                            <i class="ri-instagram-line"></i>
                         </a>
    
+                        <a href="mailto:vighnesh21ms@gmail.com" class="contact__social-link" title="vighnesh21ms@gmail.com">
+                           <i class="ri-mail-line"></i>
+                        </a>
+
+                        <a href="https://github.com/Vighnesh-M-S" class="contact__social-link" target="_blank" title="GitHub">
+                           <i class="ri-github-line"></i>
+                        </a>
+
                         <a href="https://www.linkedin.com/in/vighnesh-m-s/" class="contact__social-link" target="_blank" title="LinkedIn">
                            <i class="ri-linkedin-box-line"></i>
                         </a>
@@ -1063,7 +1166,7 @@ consultations and appointment booking. Integrated Twilio for voice input along w
                   <a href="#about" class="footer__link">About</a>
                </li>
                <li>
-                  <a href="#services" class="footer__link">Services</a>
+                  <a href="#experience" class="footer__link">Experience</a>
                </li>
                <li>
                   <a href="#projects" class="footer__link">Projects</a>
